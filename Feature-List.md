@@ -20,7 +20,11 @@
 * Users should be able to add a topic/tag to their question(s).
 * Users should be able to change or remove topics from their questions.
 
-### **Bonus**: Search
+### **Bonus**: 
+### Search
 * Users should be able to search for questions by topic/tag/title.
 * Users should be able to view the results of their search.
+
+### Up/Down Votes
+* Users should be able to up and downvote questions and answers
 
