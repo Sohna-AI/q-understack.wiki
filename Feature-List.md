@@ -1,5 +1,3 @@
-# Feature List
-
 ### Questions
 * Users should be able to view all questions asked.
 * Users should be able to create a new question.
