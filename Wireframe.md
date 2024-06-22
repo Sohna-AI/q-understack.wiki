@@ -18,7 +18,7 @@
 
 ![Screenshot 2024-06-22 101721](https://github.com/Sohna-AI/q-understack/assets/142363931/db41f98e-6a3b-485a-968a-0cc474bb356b)
 
-# Questions page
+# Question details page
 
 ![Screenshot 2024-06-22 101748](https://github.com/Sohna-AI/q-understack/assets/142363931/f9685615-8ba6-4434-97db-336849c5ce3f)
 
