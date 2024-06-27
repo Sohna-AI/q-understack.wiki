@@ -4,9 +4,13 @@
 
 ## Questions
 
-### Get All Questions
+### Get all Questions
 
-### Get All Questions Saved By User
+### Get all Questions created by User
+
+### Get all Questions saved by User
+
+### Get details of a Question by Id
 
 ### Create a Question
 
