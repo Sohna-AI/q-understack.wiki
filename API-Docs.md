@@ -18,9 +18,18 @@
 
 ### Delete a Question
 
-## Comments/Answers
+## Answers
 
-### Create a Comment
+## Create an Answer
+
+### Update an Answer
+### Delete an Answer
+
+## Comments
+
+### Create a Comment on a Question
+
+### Create a Comment on an Answer
 
 ### Update a Comment
 
