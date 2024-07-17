@@ -18,7 +18,7 @@
 ### Tags
 * Users should be able to view all tags on a question.
 * Users should be able to add a tag to their question(s).
-* Users should be able to change or remove topics from their questions.
+* Users should be able to change or remove tags from their questions.
 
 ### **Bonus**: 
 ### Search
