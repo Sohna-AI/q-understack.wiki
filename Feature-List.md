@@ -28,3 +28,9 @@
 ### Up/Down Votes
 * Users should be able to up and downvote questions and answers
 
+### Comments
+* Users should be able to view all comments on questions and answers.
+* Users should be able to create a new comments on a question.
+* Users should be able to create a new comments on a answer.
+* Users should be able to update their comments.
+* Users should be able to delete their comments.
