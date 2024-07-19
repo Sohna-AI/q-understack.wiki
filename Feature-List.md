@@ -22,6 +22,11 @@
 
 ### **Bonus**: 
 
+### Tags
+* Users should be able to view a list of all tags.
+* Users should be able to view all questions by a tag.
+* Users should be able to use tags from a suggestions list.
+
 ### Save for Later
 * Users should be able to view all of their saved answers.
 * Users should be able to save a answer for later.
