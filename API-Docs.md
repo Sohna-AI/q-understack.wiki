@@ -64,6 +64,10 @@
 - body: `False`
 
 ## Answers
+### Get all Answers
+- endpoint: `/api/answers`
+- method: `GET`
+- body: `False`
 
 ### Create an Answer
 - endpoint: `/api/answers`
