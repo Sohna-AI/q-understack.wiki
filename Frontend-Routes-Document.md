@@ -25,4 +25,19 @@ includes:
 - `Signup` and `Login` button if not logged in
 - `Ask a Question` button
 
-## `/`
+## `/questions/new` - New Question Form
+includes:
+- input field for `Title`
+- input field for `Details`
+- input field for `Expectations`
+- input field for `Tags`
+- max of 5 tags are allowed
+
+## `/questions/:question_id/edit` - Edit an existing question
+- requires to be logged in
+includes:
+- `Title` field is populated W/ current title
+- `Details` field is populated W/ current details
+- `expectations` field is populated W/ current expectation
+- `Tags` are populated W/ current tags
+- you are able to edit any info
