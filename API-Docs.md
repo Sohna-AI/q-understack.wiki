@@ -119,7 +119,7 @@
 - method: `DELETE`
 - body: `False`
 
-## Save/Follow
+## Save
 
 ### Save a Question
 - endpoint: `/api/questions/<int:question_id>/save`
