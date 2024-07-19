@@ -34,7 +34,7 @@ includes:
 - max of 5 tags are allowed
 
 ## `/questions/:question_id/edit` - Edit an existing question
-- requires to be logged in AND author of the question
+- requires user to be logged in AND be the author of the question
 - you are able to edit any info
 
 includes:
@@ -42,3 +42,44 @@ includes:
 - `Details` field is populated W/ current details
 - `expectations` field is populated W/ current expectation
 - `Tags` are populated W/ current tags
+
+## `/user/saves` - Saves page W/ user's saved questions & answers
+- requires user to be logged in
+- view all user's saved questions & answers
+
+includes:
+- User's username displayed on top
+- `Saved Question` counter
+
+     includes:
+     - question's title
+     - question's tags
+     - question's author
+     - `Unsave` button
+     - vote counter
+     - answer counter
+
+- `Saved Answer` counter
+
+     includes:
+     - answer's text
+     - answer's author
+     - question the answer relates to
+     - `Unsave` button
+     - vote counter
+     - comment counter
+
+## `user/questions` - user's asked questions
+- requires user to be logged in
+- AND be the author of these questions
+
+includes:
+- question counter
+- question's title
+- `edit` button to edit the question
+- `delete` button to delete the question
+- vote counter
+- answer counter
+
+
+
