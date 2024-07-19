@@ -34,10 +34,11 @@ includes:
 - max of 5 tags are allowed
 
 ## `/questions/:question_id/edit` - Edit an existing question
-- requires to be logged in
+- requires to be logged in AND author of the question
+- you are able to edit any info
+
 includes:
 - `Title` field is populated W/ current title
 - `Details` field is populated W/ current details
 - `expectations` field is populated W/ current expectation
 - `Tags` are populated W/ current tags
-- you are able to edit any info
