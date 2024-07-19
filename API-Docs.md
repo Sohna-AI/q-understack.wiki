@@ -1,44 +1,116 @@
 ## Auth
+### Signup
+- endpoint: `/api/signup`
+- method: `POST`
+- body: `True`
+
+### Login
+- endpoint: `/api/login`
+- method: `POST`
+- body: `True`
+
+### Logout
+- endpoint: `/api/logout`
+- method: ``
+- body: 
 
 ## User
 
 ## Questions
 
 ### Get all Questions
+- endpoint: `/api/questions`
+- method: `GET`
+- body: `False`
 
 ### Get all Questions created by User
+- endpoint: `/api/questions/current`
+- method: `GET`
+- body: `False`
 
 ### Get all Questions saved by User
+- endpoint: `/api/questions/saves`
+- method: `GET`
+- body: `False`
 
 ### Get details of a Question by Id
+- endpoint: `/api/questions/<int:question_id>`
+- method: `GET`
+- body: `False`
 
 ### Create a Question
+- endpoint: `/api/questions`
+- method: `POST`
+- body: `True`
 
 ### Update a Question
+- endpoint: `/api/questions/<int:question_id>`
+- method: `PUT`
+- body: `True`
 
 ### Delete a Question
+- endpoint: `/api/questions/<int:question_id>`
+- method: `DELETE`
+- body: `False`
 
 ## Answers
 
 ### Create an Answer
+- endpoint: `/api/answers`
+- method: `POST`
+- body: `True`
 
 ### Update an Answer
+- endpoint: `/api/answers/<int:answer_id>`
+- method: `PUT`
+- body: `True`
 
 ### Delete an Answer
+- endpoint: `/api/answers/<int:answer_id>`
+- method: `DELETE`
+- body: `False`
 
 ## Comments
 
 ### Create a Comment on a Question
+- endpoint: `/api/questions/<int:question_id>/comments`
+- method: `POST`
+- body: `True`
 
 ### Create a Comment on an Answer
+- endpoint: `/api/answers/<int:answer_id>/comments`
+- method: `POST`
+- body: `True`
 
 ### Update a Comment
+- endpoint: `/api/comments/<int:comment_id>`
+- method: `PUT`
+- body: `True`
 
 ### Delete a Comment
+- endpoint: `/api/comments/<int:comment_id>`
+- method: `DELETE`
+- body: `False`
 
 ## Save/Follow
 
 ### Save a Question
+- endpoint: `/api/questions/<int:question_id>/save`
+- method: `POST`
+- body: `False`
 
 ### Unsave a Question
+- endpoint: `/api/questions/<int:question_id>/save`
+- method: `DELETE`
+- body: `False`
+
+### Save an answer
+- endpoint: `/api/answers/<int:answer_id>/save`
+- method: `POST`
+- body: `False`
+
+### Unsave an answer
+- endpoint: `/api/answers/<int:answer_id>/save`
+- method: `DELETE`
+- body: `False`
 
