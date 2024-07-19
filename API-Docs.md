@@ -27,7 +27,6 @@
 - body: `False`
 
 ## Questions
-
 ### Get all Questions
 - endpoint: `/api/questions`
 - method: `GET`
@@ -85,6 +84,20 @@
 - body: `False`
 
 ## Comments
+### Get all Comments
+- endpoint: `/api/comments`
+- method: `GET`
+- body: `False`
+
+### Get all comments on a question
+- endpoint: `/api/questions/<int:question_id>/comments`
+- method: `GET`
+- body: `False`
+
+### Get all comments on a answer
+- endpoint: `/api/answers/<int:answer_id>/comments`
+- method: `GET`
+- body: `False`
 
 ### Create a Comment on a Question
 - endpoint: `/api/questions/<int:question_id>/comments`
